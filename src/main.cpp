@@ -359,7 +359,8 @@ void setup(void)
 
 
 
-  pars_slcancmd("C/0");
+  // pars_slcancmd("C/0");
+  pars_slcancmd((char*)"C/0");
 
   if (!slcan)
   {
